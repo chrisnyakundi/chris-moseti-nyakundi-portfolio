@@ -1,5 +1,6 @@
 
 import Link from "next/link";
+import Image from "next/image";
 
 const certifications = [
   {
@@ -10,7 +11,7 @@ const certifications = [
     description:
       "Professional learning in business intelligence, data preparation, data modelling, visualization and analytical reporting using Microsoft Power BI.",
     category: "Business Intelligence",
-    image: "/images/certificates/power-bi-certificate.jpg",
+    image: "/images/certificates/powerbi.webp",
   },
   {
     number: "02",
@@ -20,13 +21,16 @@ const certifications = [
     description:
       "Training in Angular application development, component based architecture and building interactive web application interfaces.",
     category: "Software Development",
-    image: "/images/certificates/angular-certificate.jpg",
+    image: "/images/certificates/Angular Certificate - Udemy.jpg",
   },
 ];
 
 export default function CredentialsPage() {
   return (
     <main className="credentials-page">
+
+      {/* HERO SECTION */}
+
       <section className="page-hero credentials-hero">
         <div className="page-hero-inner">
           <p className="eyebrow">EDUCATION & CREDENTIALS</p>
@@ -56,6 +60,8 @@ export default function CredentialsPage() {
         </div>
       </section>
 
+      {/* ACADEMIC BACKGROUND */}
+
       <section className="section-padding credentials-education">
         <div className="section-heading">
           <p className="eyebrow">ACADEMIC BACKGROUND</p>
@@ -78,7 +84,9 @@ export default function CredentialsPage() {
           </div>
 
           <div className="education-card-content">
-            <span className="credential-label">UNDERGRADUATE DEGREE</span>
+            <span className="credential-label">
+              UNDERGRADUATE DEGREE
+            </span>
 
             <h3>Bachelor of Science in Computer Science</h3>
 
@@ -117,7 +125,9 @@ export default function CredentialsPage() {
           </div>
 
           <div className="education-card-content">
-            <span className="credential-label">SECONDARY EDUCATION</span>
+            <span className="credential-label">
+              SECONDARY EDUCATION
+            </span>
 
             <h3>Kenya Certificate of Secondary Education</h3>
 
@@ -141,6 +151,8 @@ export default function CredentialsPage() {
         </div>
       </section>
 
+      {/* PROFESSIONAL CERTIFICATIONS */}
+
       <section className="section-padding credentials-certifications">
         <div className="section-heading">
           <p className="eyebrow">PROFESSIONAL CERTIFICATIONS</p>
@@ -158,32 +170,23 @@ export default function CredentialsPage() {
 
         <div className="certification-grid">
           {certifications.map((certificate) => (
-            <article className="certification-card" key={certificate.number}>
-              <div className="certificate-preview">
-                <div className="certificate-preview-inner">
-                  <span className="certificate-preview-label">
-                    CERTIFICATE
-                  </span>
+            <article
+              className="certification-card"
+              key={certificate.number}
+            >
+              {/* ACTUAL CERTIFICATE IMAGE */}
 
-                  <div className="certificate-preview-icon">
-                    <span>CN</span>
-                  </div>
-
-                  <p className="certificate-preview-provider">
-                    {certificate.provider}
-                  </p>
-
-                  <h3>{certificate.title}</h3>
-
-                  <span className="certificate-preview-year">
-                    {certificate.year}
-                  </span>
-
-                  <p className="certificate-preview-placeholder">
-                    Certificate image to be added
-                  </p>
-                </div>
+              <div className="certificate-preview certificate-image-preview">
+                <Image
+                  src={certificate.image}
+                  alt={`${certificate.title} certificate issued by ${certificate.provider}`}
+                  width={1200}
+                  height={850}
+                  className="certificate-image"
+                />
               </div>
+
+              {/* CERTIFICATE INFORMATION */}
 
               <div className="certification-card-content">
                 <span className="certification-category">
@@ -199,15 +202,13 @@ export default function CredentialsPage() {
                 <p className="certification-description">
                   {certificate.description}
                 </p>
-
-                <span className="certificate-image-status">
-                  Certificate image pending
-                </span>
               </div>
             </article>
           ))}
         </div>
       </section>
+
+      {/* CONTINUOUS DEVELOPMENT */}
 
       <section className="section-padding credentials-development">
         <div className="credentials-development-panel">
@@ -250,6 +251,8 @@ export default function CredentialsPage() {
         </div>
       </section>
 
+      {/* CLOSING SECTION */}
+
       <section className="section-padding credentials-closing">
         <p className="eyebrow">LET'S CONNECT</p>
 
@@ -268,6 +271,7 @@ export default function CredentialsPage() {
           Contact me <span aria-hidden="true">↗</span>
         </Link>
       </section>
+
     </main>
   );
 }

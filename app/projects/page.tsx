@@ -1,5 +1,6 @@
 
 import Link from "next/link";
+import Image from "next/image";
 
 const demonstrationProjects = [
   {
@@ -10,6 +11,7 @@ const demonstrationProjects = [
       "A business performance analysis exploring sales information, product performance and customer related insights.",
     tools: ["Power BI", "Excel", "Tableau"],
     folder: "01_Adventure-Works-Analysis",
+    image: "/images/projects/Adventure-Works-Analysis.png",
   },
   {
     number: "02",
@@ -19,6 +21,7 @@ const demonstrationProjects = [
       "An analytical project examining hospitality data to support performance monitoring and business decision making.",
     tools: ["Power BI", "Excel", "Tableau"],
     folder: "02_Hospitality-Analysis",
+    image: "/images/projects/Hospitality-Analysis.png",
   },
   {
     number: "03",
@@ -28,6 +31,7 @@ const demonstrationProjects = [
       "An exploration of employee attrition information, workforce patterns and human resource performance indicators.",
     tools: ["Power BI", "Excel", "Tableau"],
     folder: "03_HR-Attrition-Analysis",
+    image: "/images/projects/HR-Attrition-Analysis.png",
   },
   {
     number: "04",
@@ -37,6 +41,7 @@ const demonstrationProjects = [
       "An analysis of restaurant related sales and rating information to explore customer preferences and business performance.",
     tools: ["Power BI", "Excel", "Tableau"],
     folder: "04_Zomato-Sales-Rating-Analysis",
+    image: "/images/projects/Zomato-Sales-Rating-Analysis.png",
   },
   {
     number: "05",
@@ -46,6 +51,7 @@ const demonstrationProjects = [
       "A sales dashboard demonstration focused on exploring sales performance and key business indicators.",
     tools: ["Power BI", "Excel", "Tableau"],
     folder: "05_Blinkit-Sales-Dashboard",
+    image: "/images/projects/Blinkit-Sales-Dashboard.png",
   },
   {
     number: "06",
@@ -55,6 +61,7 @@ const demonstrationProjects = [
       "A sports analytics project exploring cricket related information and performance trends.",
     tools: ["Power BI", "Excel", "Tableau"],
     folder: "06_IPL-Analysis",
+    image: "/images/projects/IPL-Analysis.JPG",
   },
   {
     number: "07",
@@ -64,6 +71,7 @@ const demonstrationProjects = [
       "A banking analytics demonstration focused on exploring financial services data and business performance.",
     tools: ["Power BI", "Excel", "Tableau"],
     folder: "07_Bank-Analysis",
+   image: "/images/projects/Bank-Analysis.webp",
   },
   {
     number: "08",
@@ -73,6 +81,7 @@ const demonstrationProjects = [
       "An environmental data analysis exploring air quality information and patterns during 2024.",
     tools: ["Power BI", "Excel", "Tableau"],
     folder: "08_Amravati-AQI-2024-Analysis",
+    image: "/images/projects/Amravati-AQI-2024-Analysis.png",
   },
   {
     number: "09",
@@ -82,6 +91,7 @@ const demonstrationProjects = [
       "A data analytics demonstration examining food delivery related information and business trends.",
     tools: ["Power BI", "Excel", "Tableau"],
     folder: "09_Swiggy-Analysis",
+    image: "/images/projects/swiggy-analysis.JPG",
   },
   {
     number: "10",
@@ -91,6 +101,7 @@ const demonstrationProjects = [
       "A sales dashboard demonstration designed to explore business performance through visual reporting.",
     tools: ["Power BI", "Excel", "Tableau"],
     folder: "10_India-Sales-Dashboard",
+    image: "/images/projects/India-Sales-Dashboard.png",
   },
   {
     number: "11",
@@ -100,6 +111,7 @@ const demonstrationProjects = [
       "A collection of dashboard exercises demonstrating different approaches to data visualization and reporting.",
     tools: ["Power BI", "Excel", "Tableau"],
     folder: "11_Practice-Dashboards",
+    image: "/images/projects/Practice-Dashboards.png",
   },
   {
     number: "12",
@@ -109,6 +121,7 @@ const demonstrationProjects = [
       "A retail analytics demonstration exploring coffee shop business information and performance indicators.",
     tools: ["Power BI", "Excel", "Tableau"],
     folder: "12_Coffee-Shop-Analytics",
+    image: "/images/projects/coffee-shop-analytics.png",
   },
   {
     number: "13",
@@ -118,6 +131,7 @@ const demonstrationProjects = [
       "An automotive analytics project exploring sales related information and business performance.",
     tools: ["Power BI", "Excel", "Tableau"],
     folder: "13_BMW-Sales-Analytics",
+    image: "/images/projects/BMW-Sales-Analytics.png",
   },
   {
     number: "14",
@@ -127,6 +141,7 @@ const demonstrationProjects = [
       "An ecommerce analytics demonstration focused on exploring sales information and online business performance.",
     tools: ["Power BI", "Excel", "Tableau"],
     folder: "14_Ecommerce-Analytics",
+    image: "/images/projects/Ecommerce-Analytics.png",
   },
 ];
 
@@ -139,38 +154,11 @@ const professionalCapabilities = [
   "Analytical research and insights",
 ];
 
-const categories = [
-  "All Projects",
-  "Business Intelligence",
-  "Sales Analytics",
-  "Human Resources",
-  "Financial Services",
-  "Other Industries",
-];
-
-function getCategoryGroup(category: string) {
-  if (category.includes("Business Intelligence") || category.includes("Data Visualization")) {
-    return "Business Intelligence";
-  }
-
-  if (category.includes("Sales") || category.includes("Retail") || category.includes("Ecommerce")) {
-    return "Sales Analytics";
-  }
-
-  if (category.includes("Human Resources")) {
-    return "Human Resources";
-  }
-
-  if (category.includes("Financial Services")) {
-    return "Financial Services";
-  }
-
-  return "Other Industries";
-}
-
 export default function ProjectsPage() {
   return (
     <main className="projects-page">
+
+      {/* HERO SECTION */}
 
       <section className="page-hero projects-hero">
         <div className="page-hero-inner">
@@ -206,6 +194,8 @@ export default function ProjectsPage() {
         </div>
       </section>
 
+      {/* INTRODUCTION */}
+
       <section className="section-padding projects-introduction">
         <div className="projects-intro-grid">
           <div>
@@ -233,8 +223,11 @@ export default function ProjectsPage() {
         </div>
       </section>
 
+      {/* PROFESSIONAL ENGAGEMENTS */}
+
       <section className="section-padding client-work-section">
         <div className="client-work-panel">
+
           <div className="client-work-content">
             <p className="eyebrow">PROFESSIONAL ENGAGEMENTS</p>
 
@@ -287,6 +280,7 @@ export default function ProjectsPage() {
                     <span>PERFORMANCE</span>
                     <strong>Insights</strong>
                   </div>
+
                   <div className="dashboard-metric">
                     <span>REPORTING</span>
                     <strong>Analytics</strong>
@@ -295,6 +289,7 @@ export default function ProjectsPage() {
 
                 <div className="dashboard-chart">
                   <div className="dashboard-chart-line"></div>
+
                   <div className="dashboard-chart-bars">
                     <span></span>
                     <span></span>
@@ -323,7 +318,10 @@ export default function ProjectsPage() {
         </div>
       </section>
 
+      {/* PROJECT GALLERY */}
+
       <section className="section-padding demonstration-section">
+
         <div className="section-heading">
           <p className="eyebrow">SELECTED PORTFOLIO PROJECTS</p>
 
@@ -366,29 +364,66 @@ export default function ProjectsPage() {
         </div>
 
         <div className="project-card-grid">
+
           {demonstrationProjects.map((project) => (
-            <article className="portfolio-project-card" key={project.number}>
+            <article
+              className="portfolio-project-card"
+              key={project.number}
+            >
+
               <div className="portfolio-project-top">
                 <span className="portfolio-project-number">
                   {project.number}
                 </span>
+
                 <span className="portfolio-project-category">
                   {project.category}
                 </span>
               </div>
 
-              <div className="portfolio-project-art">
-                <span className="project-art-label">DATA ANALYTICS</span>
-                <div className="project-art-bars">
-                  <span></span>
-                  <span></span>
-                  <span></span>
-                  <span></span>
-                  <span></span>
-                  <span></span>
-                </div>
-                <div className="project-art-line"></div>
+              {/* PROJECT IMAGE */}
+
+              <div
+                className={`portfolio-project-art ${
+                  project.image ? "portfolio-project-art-featured" : ""
+                }`}
+              >
+                {project.image ? (
+                  <>
+                    <Image
+                      src={project.image}
+                      alt={`${project.title} dashboard preview`}
+                      width={1131}
+                      height={633}
+                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                      className="portfolio-project-image"
+                    />
+
+                    <span className="project-image-overlay">
+                      DASHBOARD PREVIEW
+                    </span>
+                  </>
+                ) : (
+                  <>
+                    <span className="project-art-label">
+                      DATA ANALYTICS
+                    </span>
+
+                    <div className="project-art-bars">
+                      <span></span>
+                      <span></span>
+                      <span></span>
+                      <span></span>
+                      <span></span>
+                      <span></span>
+                    </div>
+
+                    <div className="project-art-line"></div>
+                  </>
+                )}
               </div>
+
+              {/* PROJECT DETAILS */}
 
               <div className="portfolio-project-content">
                 <h3>{project.title}</h3>
@@ -410,8 +445,10 @@ export default function ProjectsPage() {
                   Explore project <span aria-hidden="true">↗</span>
                 </a>
               </div>
+
             </article>
           ))}
+
         </div>
 
         <div className="projects-github-link">
@@ -424,9 +461,13 @@ export default function ProjectsPage() {
             View all projects on GitHub <span aria-hidden="true">↗</span>
           </a>
         </div>
+
       </section>
 
+      {/* PROJECT PROCESS */}
+
       <section className="section-padding projects-process">
+
         <div className="section-heading">
           <p className="eyebrow">MY PROJECT APPROACH</p>
 
@@ -437,33 +478,46 @@ export default function ProjectsPage() {
         </div>
 
         <div className="projects-process-grid">
+
           <article>
             <span>01</span>
             <h3>Understand</h3>
-            <p>Identify the business question, objectives and reporting requirements.</p>
+            <p>
+              Identify the business question, objectives and reporting requirements.
+            </p>
           </article>
 
           <article>
             <span>02</span>
             <h3>Prepare</h3>
-            <p>Review, organize and prepare information for analysis.</p>
+            <p>
+              Review, organize and prepare information for analysis.
+            </p>
           </article>
 
           <article>
             <span>03</span>
             <h3>Analyse</h3>
-            <p>Explore the information and identify useful patterns and findings.</p>
+            <p>
+              Explore the information and identify useful patterns and findings.
+            </p>
           </article>
 
           <article>
             <span>04</span>
             <h3>Communicate</h3>
-            <p>Present findings through reports, dashboards and clear explanations.</p>
+            <p>
+              Present findings through reports, dashboards and clear explanations.
+            </p>
           </article>
+
         </div>
       </section>
 
+      {/* CLOSING SECTION */}
+
       <section className="section-padding projects-closing">
+
         <p className="eyebrow">HAVE A PROJECT IN MIND?</p>
 
         <h2>
@@ -479,6 +533,7 @@ export default function ProjectsPage() {
         <Link href="/contact" className="button button-primary">
           Start a conversation <span aria-hidden="true">↗</span>
         </Link>
+
       </section>
 
     </main>
