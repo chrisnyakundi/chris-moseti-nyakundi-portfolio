@@ -8,52 +8,49 @@ import { useEffect } from "react";
 const expertise = [
   {
     number: "01",
-    title: "Business Intelligence",
+    title: "Data Analytics & Business Intelligence",
     description:
-      "Transforming business data into clear dashboards, meaningful reports and practical insights that support better decisions.",
-    tags: ["Power BI", "Tableau", "Excel", "Grafana"],
+      "Transforming complex data into meaningful insights, interactive dashboards and actionable reports that support informed business decisions, performance monitoring and strategic planning.",
+    tags: [
+      "Power BI",
+      "Tableau",
+      "Excel",
+      "SQL",
+      "Python",
+      "R",
+      "Grafana",
+      "Looker Studio",
+    ],
   },
   {
     number: "02",
-    title: "Data Analytics & Research",
+    title: "AI, Agentic Workflows & Analytics Automation",
     description:
-      "Working with structured and unstructured data through preparation, analysis, interpretation and evidence based reporting.",
-    tags: ["SQL", "Python", "SPSS", "ATLAS.ti"],
+      "Applying artificial intelligence and intelligent automation to improve analytical workflows, streamline reporting, support data extraction and querying, identify anomalies and strengthen data driven decision making.",
+    tags: [
+      "AI Agents",
+      "Prompt Engineering",
+      "AI Copilots",
+      "Workflow Automation",
+      "Natural Language to SQL",
+      "Automated Reporting",
+      "Data Validation",
+    ],
   },
   {
     number: "03",
     title: "Software Development",
     description:
-      "Developing and supporting digital applications, integrating frontend interfaces with backend services and databases.",
-    tags: ["Angular", "PHP", "Java", "SQL Server"],
-  },
-  {
-    number: "04",
-    title: "Business & Enterprise Systems",
-    description:
-      "Supporting business processes through customer relationship management, enterprise systems, reporting and information management.",
-    tags: ["CRM", "ERP", "Zoho CRM", "Business Systems"],
-  },
-  {
-    number: "05",
-    title: "Customer Experience",
-    description:
-      "Bringing together technical understanding, communication and service delivery to support customers and improve business interactions.",
+      "Developing and supporting digital applications by connecting frontend interfaces, backend services, APIs and databases to deliver practical software solutions for business needs.",
     tags: [
-      "Customer Support",
-      "Client Communication",
-      "Problem Solving",
-    ],
-  },
-  {
-    number: "06",
-    title: "Project & Operations Support",
-    description:
-      "Contributing to project coordination, operational processes, documentation, troubleshooting and continuous improvement.",
-    tags: [
-      "Documentation",
-      "Coordination",
-      "Process Improvement",
+      "Angular",
+      "NextJS",
+      "PHP",
+      "Java",
+      "Python",
+      "SQL Server",
+      "Firebase",
+      "API Integration",
     ],
   },
 ];

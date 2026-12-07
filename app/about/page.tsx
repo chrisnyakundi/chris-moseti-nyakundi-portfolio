@@ -38,7 +38,7 @@ const professionalAreas = [
 const careerHighlights = [
   {
     period: "January 2024 to Present",
-    role: "Freelance Technical Consultant & Project Analyst",
+    role: "Contractual BI & Data analytics developer | Project Analyst | Technical Consultant ",
     organisation: "Remote and Contractual Engagements",
     description:
       "Delivering analytical, research, reporting and technology focused project assignments for clients.",

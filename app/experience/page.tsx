@@ -10,7 +10,7 @@ const experiences = [
     overview:
       "Delivering technical consulting, business intelligence, data analytics, research and project support services through freelance and remote client engagements.",
     achievements: [
-      "Developed more than 25 Power BI and Tableau dashboards for analytical reporting and business performance monitoring.",
+      "Developed more than 25 PowerBI Projects, 25+ Tableau projects, over 60 Advanced Excel projects and 20+ SQL for analytical reporting and business performance monitoring.",
       "Completed more than 20 freelance projects and contractual assignments across different client requirements.",
       "Worked with datasets containing more than 500,000 records, supporting data preparation, analysis and reporting.",
       "Automated reporting and data preparation workflows to reduce repetitive manual tasks.",
@@ -34,7 +34,7 @@ const experiences = [
     overview:
       "Contributed to the development and improvement of web application functionality, working with Angular interfaces, backend APIs and SQL Server databases alongside senior developers.",
     achievements: [
-      "Developed and improved approximately 7 to 10 Angular features, modules and components across two software projects.",
+      "Developed and improved approximately 10 Angular features, modules and components across two software projects.",
       "Built user registration and login interfaces to support application functionality.",
       "Integrated Angular forms with backend APIs to submit and retrieve information from SQL Server databases.",
       "Tested API requests and responses, database connectivity and frontend to backend communication.",
