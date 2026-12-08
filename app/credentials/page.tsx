@@ -11,7 +11,7 @@ const certifications = [
     description:
       "Professional learning in business intelligence, data preparation, data modelling, visualization and analytical reporting using Microsoft Power BI.",
     category: "Business Intelligence",
-    image: "/images/certificates/powerbi.webp",
+    image: "/images/certificates/power-bi-data-analyst-power-platform-fundamentals.jpg",
   },
   {
     number: "02",

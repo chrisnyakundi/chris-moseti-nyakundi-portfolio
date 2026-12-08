@@ -64,7 +64,7 @@ const featuredProjects = [
       "Exploring banking data to uncover performance trends, customer insights and actionable business intelligence.",
     image: "/images/projects/Bank-Analysis.webp",
     folder: "07_Bank",
-    tools: ["Power BI", "Excel", "Tableau"],
+    tools: ["SQL"],
   },
   {
     number: "02",
@@ -74,7 +74,7 @@ const featuredProjects = [
       "Analysing retail sales performance, product trends and outlet level insights through interactive dashboards.",
     image: "/images/projects/Blinkit-Sales-Dashboard.png",
     folder: "05_Blinkit-Sales-Dashboard",
-    tools: ["Power BI", "Excel", "Tableau"],
+    tools: ["Power BI", "Excel", ],
   },
   {
     number: "03",
@@ -84,7 +84,7 @@ const featuredProjects = [
       "Turning automotive sales data into meaningful insights on performance, trends and business opportunities.",
     image: "/images/projects/BMW-Sales-Analytics.png",
     folder: "13_BMW-Sales-Analytics",
-    tools: ["Power BI", "Excel", "Tableau"],
+    tools: ["Tableau", "Powerpoint"],
   },
 ];
 

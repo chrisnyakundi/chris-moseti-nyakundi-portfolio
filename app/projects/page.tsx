@@ -9,7 +9,7 @@ const demonstrationProjects = [
     category: "Business Intelligence",
     description:
       "A business performance analysis exploring sales information, product performance and customer related insights.",
-    tools: ["Power BI", "Excel", "Tableau"],
+    tools: ["SQL", "Power BI", "Excel", "Tableau"],
     folder: "01_Adventure-Works-Analysis",
     image: "/images/projects/Adventure-Works-Analysis.png",
   },
@@ -19,7 +19,7 @@ const demonstrationProjects = [
     category: "Hospitality Analytics",
     description:
       "An analytical project examining hospitality data to support performance monitoring and business decision making.",
-    tools: ["Power BI", "Excel", "Tableau"],
+    tools: ["SQL","Power BI", "Excel", "Tableau"],
     folder: "02_Hospitality-Analysis",
     image: "/images/projects/Hospitality-Analysis.png",
   },
@@ -29,7 +29,7 @@ const demonstrationProjects = [
     category: "Human Resources Analytics",
     description:
       "An exploration of employee attrition information, workforce patterns and human resource performance indicators.",
-    tools: ["Power BI", "Excel", "Tableau"],
+    tools: ["SQL", "Power BI", "Excel", "Tableau"],
     folder: "03_HR-Attrition-Analysis",
     image: "/images/projects/HR-Attrition-Analysis.png",
   },
@@ -39,7 +39,7 @@ const demonstrationProjects = [
     category: "Sales & Customer Analytics",
     description:
       "An analysis of restaurant related sales and rating information to explore customer preferences and business performance.",
-    tools: ["Power BI", "Excel", "Tableau"],
+    tools: ["SQL", "Tableau"],
     folder: "04_Zomato-Sales-Rating-Analysis",
     image: "/images/projects/Zomato-Sales-Rating-Analysis.png",
   },
@@ -49,7 +49,7 @@ const demonstrationProjects = [
     category: "Sales Analytics",
     description:
       "A sales dashboard demonstration focused on exploring sales performance and key business indicators.",
-    tools: ["Power BI", "Excel", "Tableau"],
+    tools: ["Power BI", "Excel", ],
     folder: "05_Blinkit-Sales-Dashboard",
     image: "/images/projects/Blinkit-Sales-Dashboard.png",
   },
@@ -59,9 +59,9 @@ const demonstrationProjects = [
     category: "Sports Analytics",
     description:
       "A sports analytics project exploring cricket related information and performance trends.",
-    tools: ["Power BI", "Excel", "Tableau"],
+    tools: ["	Python", "Pandas", "Matplotlib", "Seaborn"],
     folder: "06_IPL-Analysis",
-    image: null,
+    image: "/images/projects/IPL-Analysis.jpg",
   },
   {
     number: "07",
@@ -69,9 +69,9 @@ const demonstrationProjects = [
     category: "Financial Services Analytics",
     description:
       "A banking analytics demonstration focused on exploring financial services data and business performance.",
-    tools: ["Power BI", "Excel", "Tableau"],
+    tools: ["Power BI", "SQL"],
     folder: "07_Bank-Analysis",
-    image: null,
+    image: "/images/projects/Bank-Analysis.webp",
   },
   {
     number: "08",
@@ -79,7 +79,7 @@ const demonstrationProjects = [
     category: "Environmental Analytics",
     description:
       "An environmental data analysis exploring air quality information and patterns during 2024.",
-    tools: ["Power BI", "Excel", "Tableau"],
+    tools: ["Power BI", "Python"],
     folder: "08_Amravati-AQI-2024-Analysis",
     image: "/images/projects/Amravati-AQI-2024-Analysis.png",
   },
@@ -89,9 +89,9 @@ const demonstrationProjects = [
     category: "Business & Sales Analytics",
     description:
       "A data analytics demonstration examining food delivery related information and business trends.",
-    tools: ["Power BI", "Excel", "Tableau"],
+    tools: ["SQL"],
     folder: "09_Swiggy-Analysis",
-    image: null,
+    image: "/images/projects/swiggy-analysis.jpg",
   },
   {
     number: "10",
@@ -99,7 +99,7 @@ const demonstrationProjects = [
     category: "Sales & Performance Analytics",
     description:
       "A sales dashboard demonstration designed to explore business performance through visual reporting.",
-    tools: ["Power BI", "Excel", "Tableau"],
+    tools: ["Power BI"],
     folder: "10_India-Sales-Dashboard",
     image: "/images/projects/India-Sales-Dashboard.png",
   },
@@ -109,7 +109,7 @@ const demonstrationProjects = [
     category: "Data Visualization",
     description:
       "A collection of dashboard exercises demonstrating different approaches to data visualization and reporting.",
-    tools: ["Power BI", "Excel", "Tableau"],
+    tools: ["Power BI", "Tableau"],
     folder: "11_Practice-Dashboards",
     image: "/images/projects/Practice-Dashboards.png",
   },
@@ -119,7 +119,7 @@ const demonstrationProjects = [
     category: "Retail Analytics",
     description:
       "A retail analytics demonstration exploring coffee shop business information and performance indicators.",
-    tools: ["Power BI", "Excel", "Tableau"],
+    tools: ["Power BI", "Powerpoint"],
     folder: "12_Coffee-Shop-Analytics",
     image: "/images/projects/coffee-shop-analytics.png",
   },
@@ -129,7 +129,7 @@ const demonstrationProjects = [
     category: "Automotive Analytics",
     description:
       "An automotive analytics project exploring sales related information and business performance.",
-    tools: ["Power BI", "Excel", "Tableau"],
+    tools: ["Powerpoint", "Tableau"],
     folder: "13_BMW-Sales-Analytics",
     image: "/images/projects/BMW-Sales-Analytics.png",
   },
@@ -139,7 +139,7 @@ const demonstrationProjects = [
     category: "Ecommerce Analytics",
     description:
       "An ecommerce analytics demonstration focused on exploring sales information and online business performance.",
-    tools: ["Power BI", "Excel", "Tableau"],
+    tools: ["Power BI", "Excel", "Tableau", "SQL"],
     folder: "14_Ecommerce-Analytics",
     image: "/images/projects/Ecommerce-Analytics.png",
   },
@@ -170,8 +170,8 @@ export default function ProjectsPage() {
           </h1>
 
           <p className="page-hero-description">
-            Explore selected work demonstrating my experience in
-            business intelligence, data analytics, visualization,
+            Explore <b> fourteen</b> selected work projects demonstrating my experience in
+            business intelligence in reporting KPI Metrics, data analytics, visualization,
             software related projects and business problem solving.
             Each project reflects a practical approach to understanding
             information and communicating insights.

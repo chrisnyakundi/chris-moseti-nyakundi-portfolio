@@ -82,7 +82,9 @@ export default function ContactPage() {
                 I welcome conversations around technology, data, business
                 solutions, research and professional opportunities.
               </p>
-
+              <span className="contact-eyebrow">
+              Tel: +254 743687770 / +254 769086113
+            </span>
               <div className="contact-panel-divider" />
 
               <span className="contact-panel-label">BASED IN</span>

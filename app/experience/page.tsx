@@ -5,8 +5,8 @@ const experiences = [
   {
     number: "01",
     period: "January 2024 to Present",
-    role: "Freelance Technical Consultant & Project Analyst",
-    organisation: "Independent Contractor | Remote and Contractual Engagements",
+    role: "Contractual Business intelligence & Data analytics developer | Project Analyst | Technical Consultant",
+    organisation: "Independent Contractors , Remote and Contractual Engagements",
     overview:
       "Delivering technical consulting, business intelligence, data analytics, research and project support services through freelance and remote client engagements.",
     achievements: [

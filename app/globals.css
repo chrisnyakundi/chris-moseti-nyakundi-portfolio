@@ -5247,3 +5247,767 @@ a {
     transform: none;
   }
 }
+
+
+
+
+/* =========================================
+   CREDENTIALS PAGE ANIMATIONS
+   Premium motion and interaction effects
+========================================= */
+
+/* 1. HERO SECTION */
+
+.credentials-hero .page-hero-inner {
+  animation: credentialsHeroReveal 1s ease both;
+}
+
+.credentials-hero .eyebrow {
+  animation: credentialsFadeUp 0.8s ease 0.1s both;
+}
+
+.credentials-hero h1 {
+  animation: credentialsFadeUp 0.9s ease 0.2s both;
+}
+
+.credentials-hero .page-hero-description {
+  animation: credentialsFadeUp 0.9s ease 0.35s both;
+}
+
+.credentials-hero .page-hero-links {
+  animation: credentialsFadeUp 0.9s ease 0.5s both;
+}
+
+/* 2. SECTION HEADINGS */
+
+.credentials-page .section-heading {
+  animation: credentialsFadeUp 0.9s ease both;
+}
+
+.credentials-page .section-heading .eyebrow {
+  transition: letter-spacing 0.4s ease;
+}
+
+.credentials-page .section-heading:hover .eyebrow {
+  letter-spacing: 0.2em;
+}
+
+/* 3. EDUCATION CARDS */
+
+.education-card {
+  animation: credentialsFadeUp 0.9s ease both;
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
+}
+
+.education-card:nth-of-type(2) {
+  animation-delay: 0.15s;
+}
+
+.education-card:nth-of-type(3) {
+  animation-delay: 0.3s;
+}
+
+.education-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 40px rgba(8, 23, 37, 0.09);
+}
+
+.education-card-icon {
+  transition:
+    transform 0.4s ease,
+    background 0.4s ease;
+}
+
+.education-card:hover .education-card-icon {
+  transform: rotate(8deg) scale(1.08);
+}
+
+.education-status span {
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+/* 4. EDUCATION SUBJECT TAGS */
+
+.education-subjects span {
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.education-subjects span:hover {
+  transform: translateY(-4px);
+  background: #42d6bd;
+  color: #081725;
+}
+
+/* 5. CERTIFICATION CARDS */
+
+.certification-card {
+  animation: credentialsFadeUp 0.9s ease both;
+  transition:
+    transform 0.45s ease,
+    box-shadow 0.45s ease;
+}
+
+.certification-card:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.certification-card:hover {
+  transform: translateY(-9px);
+  box-shadow: 0 22px 45px rgba(8, 23, 37, 0.12);
+}
+
+/* 6. CERTIFICATE IMAGES */
+
+.certificate-image-preview {
+  overflow: hidden;
+}
+
+.certificate-image {
+  transition:
+    transform 0.7s cubic-bezier(0.2, 0.7, 0.3, 1),
+    filter 0.5s ease;
+}
+
+.certification-card:hover .certificate-image {
+  transform: scale(1.055);
+  filter: brightness(1.04);
+}
+
+/* 7. CERTIFICATION INFORMATION */
+
+.certification-card-content h3 {
+  transition: color 0.3s ease;
+}
+
+.certification-card:hover .certification-card-content h3 {
+  color: #159e91;
+}
+
+.certification-category {
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.certification-card:hover .certification-category {
+  transform: translateY(-2px);
+}
+
+/* 8. CONTINUOUS DEVELOPMENT PANEL */
+
+.credentials-development-panel {
+  animation: credentialsFadeUp 1s ease both;
+  transition:
+    transform 0.45s ease,
+    box-shadow 0.45s ease;
+}
+
+.credentials-development-panel:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 22px 45px rgba(8, 23, 37, 0.1);
+}
+
+/* 9. DEVELOPMENT LIST ITEMS */
+
+.development-list > div {
+  animation: credentialsSlideRight 0.8s ease both;
+  transition:
+    transform 0.35s ease,
+    background 0.35s ease,
+    padding 0.35s ease;
+}
+
+.development-list > div:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.development-list > div:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.development-list > div:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.development-list > div:nth-child(4) {
+  animation-delay: 0.4s;
+}
+
+.development-list > div:hover {
+  transform: translateX(8px);
+}
+
+.development-list > div span {
+  transition:
+    transform 0.35s ease,
+    color 0.35s ease;
+}
+
+.development-list > div:hover span {
+  transform: scale(1.15);
+  color: #42d6bd;
+}
+
+/* 10. CLOSING SECTION */
+
+.credentials-closing {
+  animation: credentialsFadeUp 1s ease both;
+}
+
+.credentials-closing h2 span {
+  display: inline-block;
+  transition: transform 0.4s ease;
+}
+
+.credentials-closing h2:hover span {
+  transform: translateX(5px);
+}
+
+/* 11. BUTTON INTERACTIONS */
+
+.credentials-page .button {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+.credentials-page .button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(8, 23, 37, 0.15);
+}
+
+.credentials-page .button span {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.credentials-page .button:hover span {
+  transform: translate(3px, -3px);
+}
+
+/* 12. ANIMATION KEYFRAMES */
+
+@keyframes credentialsFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes credentialsHeroReveal {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes credentialsSlideRight {
+  from {
+    opacity: 0;
+    transform: translateX(-22px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* 13. ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .credentials-page *,
+  .credentials-page *::before,
+  .credentials-page *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* 14. MOBILE OPTIMISATION */
+
+@media (max-width: 768px) {
+  .education-card:hover,
+  .certification-card:hover,
+  .credentials-development-panel:hover {
+    transform: translateY(-3px);
+  }
+
+  .development-list > div:hover {
+    transform: translateX(3px);
+  }
+}
+
+
+
+
+/* ==========================================
+   ABOUT PAGE PROFESSIONAL CONTENT STYLING
+========================================== */
+
+.about-page {
+  --about-accent: #159e91;
+  --about-teal: #42d6bd;
+  --about-navy: #081725;
+}
+
+/* Hero highlights */
+
+.about-hero-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px 0 30px;
+}
+
+.about-hero-highlights span {
+  padding: 9px 15px;
+  border: 1px solid rgba(66, 214, 189, 0.4);
+  border-radius: 30px;
+  color: #42d6bd;
+  background: rgba(66, 214, 189, 0.07);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+/* Profile heading */
+
+.about-section-title span,
+.about-page .section-heading h2 span,
+.about-strengths h2 span,
+.about-education-panel h2 span,
+.about-closing h2 span {
+  color: var(--about-accent);
+}
+
+.about-profile-tagline {
+  margin-top: 22px;
+  color: var(--about-accent);
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Profile paragraphs */
+
+.about-intro-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+}
+
+.about-intro-copy p {
+  line-height: 1.95;
+  color: #52616d;
+  font-size: 15px;
+}
+
+.about-intro-copy strong {
+  color: #081725;
+  font-weight: 700;
+}
+
+.about-intro-copy .about-highlight {
+  color: #159e91;
+}
+
+/* Career achievement cards */
+
+.about-achievement-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 45px;
+}
+
+.about-achievement-card {
+  position: relative;
+  padding: 30px 24px;
+  border: 1px solid rgba(8, 23, 37, 0.09);
+  border-radius: 12px;
+  background: #fff;
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
+}
+
+.about-achievement-card:hover {
+  transform: translateY(-7px);
+  border-color: #42d6bd;
+  box-shadow: 0 18px 38px rgba(8, 23, 37, 0.09);
+}
+
+.about-achievement-number {
+  display: block;
+  margin-bottom: 20px;
+  color: #159e91;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+
+.about-achievement-card h3 {
+  margin-bottom: 9px;
+  color: #081725;
+  font-size: clamp(28px, 3vw, 38px);
+  font-weight: 800;
+}
+
+.about-achievement-card p {
+  color: #687782;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Professional capabilities */
+
+.about-area-card {
+  border: 1px solid rgba(8, 23, 37, 0.09);
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
+}
+
+.about-area-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(21, 158, 145, 0.5);
+  box-shadow: 0 18px 38px rgba(8, 23, 37, 0.09);
+}
+
+.about-area-card .card-number {
+  color: #159e91;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+}
+
+.about-area-card h3 {
+  color: #081725;
+  transition: color 0.3s ease;
+}
+
+.about-area-card:hover h3 {
+  color: #159e91;
+}
+
+.about-area-tools {
+  display: block;
+  margin-top: 18px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(8, 23, 37, 0.1);
+  color: #159e91;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.9;
+}
+
+/* Professional strengths */
+
+.about-strengths-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 65px;
+}
+
+.about-strengths h2 {
+  margin: 15px 0 20px;
+}
+
+.about-strengths-grid > div:first-child > p:last-child {
+  color: #64727c;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.about-strength-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.about-strength-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  padding: 17px 0;
+  border-bottom: 1px solid rgba(8, 23, 37, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.about-strength-item:hover {
+  transform: translateX(7px);
+}
+
+.about-strength-item span {
+  flex-shrink: 0;
+  color: #159e91;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.about-strength-item p {
+  color: #344653;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Professional journey */
+
+.about-timeline-number {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #159e91;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+}
+
+.about-timeline-content h3 {
+  color: #081725;
+  transition: color 0.3s ease;
+}
+
+.about-timeline-item:hover .about-timeline-content h3 {
+  color: #159e91;
+}
+
+.about-timeline-company {
+  color: #159e91;
+  font-weight: 700;
+}
+
+/* Education */
+
+.about-education-intro {
+  margin-top: 18px;
+  color: #667580;
+  line-height: 1.8;
+}
+
+.about-education-label {
+  display: inline-block;
+  margin-bottom: 14px;
+  color: #159e91;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+}
+
+/* Closing section */
+
+.about-closing h2 span {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.about-closing h2:hover span {
+  transform: translateX(5px);
+}
+
+/* Responsive layout */
+
+@media (max-width: 900px) {
+  .about-achievement-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-strengths-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-achievement-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .about-achievement-card {
+    padding: 22px 16px;
+  }
+
+  .about-hero-highlights {
+    gap: 8px;
+  }
+
+  .about-hero-highlights span {
+    font-size: 10px;
+    padding: 8px 11px;
+  }
+
+  .about-intro-copy p {
+    font-size: 14px;
+  }
+}
+
+
+
+
+/* ==========================================
+   EXPERTISE PAGE: EIGHT GLOWING SERVICE CARDS
+========================================== */
+
+.expertise-service-grid .expertise-service-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  border: 1px solid rgba(66, 214, 189, 0.38);
+  border-radius: 14px;
+
+  box-shadow:
+    0 0 0 1px rgba(66, 214, 189, 0.06),
+    0 0 14px rgba(66, 214, 189, 0.09),
+    inset 0 0 18px rgba(66, 214, 189, 0.025);
+
+  transition:
+    border-color 0.4s ease,
+    box-shadow 0.4s ease,
+    transform 0.4s ease;
+}
+
+/* Subtle animated border glow */
+
+.expertise-service-grid .expertise-service-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(66, 214, 189, 0.9),
+    transparent 30%,
+    transparent 65%,
+    rgba(66, 214, 189, 0.75)
+  );
+
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+
+  opacity: 0.65;
+  pointer-events: none;
+
+  transition: opacity 0.4s ease;
+}
+
+/* Glowing corners */
+
+.expertise-service-grid .expertise-service-card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+
+  width: 95px;
+  height: 95px;
+
+  background: radial-gradient(
+    circle at top right,
+    rgba(66, 214, 189, 0.19),
+    transparent 72%
+  );
+
+  pointer-events: none;
+  opacity: 0.75;
+
+  transition:
+    opacity 0.4s ease,
+    transform 0.4s ease;
+}
+
+/* Hover interaction */
+
+.expertise-service-grid .expertise-service-card:hover {
+  transform: translateY(-7px);
+
+  border-color: rgba(66, 214, 189, 0.95);
+
+  box-shadow:
+    0 0 0 1px rgba(66, 214, 189, 0.25),
+    0 0 18px rgba(66, 214, 189, 0.22),
+    0 0 38px rgba(66, 214, 189, 0.12),
+    inset 0 0 25px rgba(66, 214, 189, 0.055);
+}
+
+.expertise-service-grid .expertise-service-card:hover::before {
+  opacity: 1;
+}
+
+.expertise-service-grid .expertise-service-card:hover::after {
+  opacity: 1;
+  transform: scale(1.35);
+}
+
+/* Highlight card numbers */
+
+.expertise-service-grid .expertise-service-card .card-number {
+  color: #42d6bd;
+  transition:
+    text-shadow 0.4s ease,
+    color 0.4s ease;
+}
+
+.expertise-service-grid .expertise-service-card:hover .card-number {
+  color: #42d6bd;
+  text-shadow: 0 0 12px rgba(66, 214, 189, 0.65);
+}
+
+/* Smooth technology tag interaction */
+
+.expertise-service-grid .expertise-tools span {
+  transition:
+    border-color 0.3s ease,
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.expertise-service-grid .expertise-service-card:hover
+.expertise-tools span {
+  border-color: rgba(66, 214, 189, 0.4);
+}
+
+.expertise-service-grid .expertise-tools span:hover {
+  transform: translateY(-3px);
+  background: rgba(66, 214, 189, 0.13);
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .expertise-service-grid .expertise-service-card,
+  .expertise-service-grid .expertise-service-card::before,
+  .expertise-service-grid .expertise-service-card::after,
+  .expertise-service-grid .expertise-tools span {
+    transition: none !important;
+  }
+}
